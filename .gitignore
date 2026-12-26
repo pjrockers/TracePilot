@@ -1,0 +1,33 @@
+# Node.js
+node_modules/
+.next/
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Testing
+coverage/
+.pytest_cache/
+playwright-report/
+test-results/
+
+# Logs
+*.log
